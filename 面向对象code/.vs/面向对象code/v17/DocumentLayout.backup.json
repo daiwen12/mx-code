@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Action.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\Action.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Action.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\Action.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Elephant.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\Elephant.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Refrigerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\Refrigerator.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Refrigerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\Refrigerator.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Elephant.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6185017B-4879-4D55-8C82-6C8B62CDB785}|\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code.vcxproj|solutionrelative:\u9762\u5411\u5BF9\u8C61code\\Elephant.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Refrigerator.cpp",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Refrigerator.cpp",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\Refrigerator.cpp",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Refrigerator.cpp",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\Refrigerator.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T13:03:23.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Elephant.cpp",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Elephant.cpp",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\Elephant.cpp",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Elephant.cpp",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\Elephant.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T13:03:00.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Action.cpp",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Action.cpp",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\Action.cpp",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Action.cpp",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\Action.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T13:02:33.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Action.h",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Action.h",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\Action.h",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Action.h",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\Action.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T13:00:59.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Refrigerator.h",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Refrigerator.h",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\Refrigerator.h",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Refrigerator.h",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\Refrigerator.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T13:04:20.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\main.cpp",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\main.cpp",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\main.cpp",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T13:04:34.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Elephant.h",
+              "DocumentMoniker": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Elephant.h",
+              "RelativeDocumentMoniker": "\u9762\u5411\u5BF9\u8C61code\\Elephant.h",
+              "ToolTip": "D:\\\u9762\u5411\u5BF9\u8C61\u5B9E\u9A8C\\\u9762\u5411\u5BF9\u8C61code\\\u9762\u5411\u5BF9\u8C61code\\Elephant.h",
+              "RelativeToolTip": "\u9762\u5411\u5BF9\u8C61code\\Elephant.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T13:03:54.337Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
